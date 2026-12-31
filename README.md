@@ -38,7 +38,7 @@ Dicee-Challenge/
 ## 🚀 Getting Started
 
 1. Clone this repository:
-   `git clone <your-repository-url>`
+   `git clone https://github.com/Sandhya-ai-bit/Dice-Game.git`
 2. Open the project folder.
 3. Launch `index.html` in your browser.
 
