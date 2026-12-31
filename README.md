@@ -29,7 +29,7 @@ A simple, interactive two-player dice game developed using **HTML, CSS, and Java
 ```text
 Dicee-Challenge/
 ├── images/
-├── index.html
+├── dicee.html
 ├── styles.css
 ├── index.js
 └── README.md
